@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="hidetitlebar">
+  <schema id="org.gnome.shell.extensions.hidetitlebar"
+          path="/org/gnome/shell/extensions/hidetitlebar/">
+    <key name="auto-undecorate" type="b">
+      <default>true</default>
+      <summary>Automatically remove titlebars</summary>
+      <description>
+        Undecorate existing windows when the extension starts and every
+        new X11/Xwayland window when it appears.
+      </description>
+    </key>
+    <key name="skip-apps" type="as">
+      <default>[]</default>
+      <summary>Window classes to leave decorated</summary>
+      <description>
+        WM_CLASS values that automatic mode must not touch. Matching is
+        exact, e.g. 'firefox' or 'Blender'.
+      </description>
+    </key>
+  </schema>
+</schemalist>

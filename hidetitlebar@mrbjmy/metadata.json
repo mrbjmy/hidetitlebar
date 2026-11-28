@@ -1,0 +1,20 @@
+{
+    "uuid": "hidetitlebar@mrbjmy",
+    "extension-id": "hidetitlebar",
+    "gettext-domain": "hidetitlebar",
+    "name": "hidetitlebar",
+    "version": 2,
+    "description": "Removes window-manager titlebars from X11/Xwayland windows at startup and for new windows. Manual toggle in the window menu (Alt+Space). Native Wayland and app-internal titlebars are not affected.",
+    "shell-version": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.hidetitlebar",
+    "original-authors": "sun.wxg@gmail.com",
+    "url": "https://github.com/mrbjmy/hidetitlebar"
+}
